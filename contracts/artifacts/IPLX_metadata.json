@@ -1,0 +1,127 @@
+{
+	"compiler": {
+		"version": "0.8.17+commit.8df45f5f"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "amount",
+						"type": "uint256"
+					}
+				],
+				"name": "burn",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/gPLX.sol": "IPLX"
+		},
+		"evmVersion": "london",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/gPLX.sol": {
+			"keccak256": "0x4dafab0636801da564b360ba74e3fff986465d29f0fd9daeb96067c048d83247",
+			"urls": [
+				"bzz-raw://f35d0faa8aa9d00503ac81e8c988480a5d814072716889c53c59da8b1076ed1a",
+				"dweb:/ipfs/QmSxtwBPng5wAv991htZSeH7Scd2JpsRfi2ttuCnRtabpP"
+			]
+		},
+		"contracts/interfaces/IERC20.sol": {
+			"keccak256": "0x1ab3012a280c139badcae1b45bb4f3040fa0287d1d9240e007906b62092ed667",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://3b9a87689cea8284ae4259f3ddda605c6392a6997eb0f25b05abe646ebc39e9d",
+				"dweb:/ipfs/QmQwuaf32TkAT9TGL3xkTHoLat6CAd1VVjdcUAZKrasUWo"
+			]
+		},
+		"contracts/interfaces/IgPLX.sol": {
+			"keccak256": "0xfc6d5b2d8777087ec04dfa4bfab39b1ef7140c33874bc4dba7c0de25ba56fe39",
+			"urls": [
+				"bzz-raw://25cde4ac86edfc96a4713d97a077edbb5d3f2442d9cdc92f42888ce351e4dcf2",
+				"dweb:/ipfs/QmVbBcpv3k4jeqWAZp4DsrTvj95kyhP8kEMG6hTdwLCLWy"
+			]
+		},
+		"contracts/libraries/Address.sol": {
+			"keccak256": "0x230882905380e18c6c393b73e9f3f9eb8b8a4c976250961a6d64ebca993c5e77",
+			"urls": [
+				"bzz-raw://34419380efb7c2cdb1f23beb883b674159bc52f1b3b3bd8f70ac91b7c55b56b5",
+				"dweb:/ipfs/QmXnHW5k5SSym8tsswzXVu4ihpWkVyX1V5dAHgo5wWW78u"
+			]
+		},
+		"contracts/libraries/ERC20Upgradeable.sol": {
+			"keccak256": "0x0f9ba2c09c60a5518dcc6cf66a74a7752250d99a822eb4c7741bc758a224b0b7",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://2f78b82ee32e39106655ae1be7772844ce2a01514c255dbfc3002319e3a3aeff",
+				"dweb:/ipfs/QmWsGCq73vJjxYi7zHDGC7QnEzQjahRbm1mXmAsDRqDHx9"
+			]
+		},
+		"contracts/libraries/Initializable.sol": {
+			"keccak256": "0x57cc2aea6644ec833dbd19d8ede830833db77d0adfbf2d40a3926fd85d301a3c",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://0ed0aff7ce86c9d2a633e9a4991a381be68da5d6bd94c7c9205fcafe69925ba1",
+				"dweb:/ipfs/QmdrLfGmngL4rygLCxQUPvD852fRTSrVMLPTP44PVYS7Sz"
+			]
+		},
+		"contracts/libraries/OwnableUpgradeable.sol": {
+			"keccak256": "0x93491800167aa047fda8f71eabd55ed9fa52b824b73cd6a77c84261338872ef8",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://bac7042e4f2211ef5895b6c45db5f13c6c6c319678b962fb528a8d2646e129ac",
+				"dweb:/ipfs/QmZd1uHZBD7hrsjTX3wBdfKkfDfkgjEJ8VD3uzPT8HmhJE"
+			]
+		},
+		"contracts/libraries/SafeERC20.sol": {
+			"keccak256": "0x6ad5bcb279432b5f864d1fa4616caf280cd8eb3f48624788ea53514e3b0fedbf",
+			"urls": [
+				"bzz-raw://94a92640343969fdf285896bae41c3b40c1cece830ead6024207562d79dd1f48",
+				"dweb:/ipfs/QmdpJAoEVVsNPhh9G9NjD9iEtZrNhbVF6zK9R8oZFYMa84"
+			]
+		},
+		"contracts/libraries/SafeMath.sol": {
+			"keccak256": "0x5ea01ccb9d51ccb2dfeaf50bf0577ef9a4663df3a4f48223cd0b95f5bac83bb7",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://a786fcfa784ab78c175f253f99cdfe13ba523842c500ed238cc65c8171127512",
+				"dweb:/ipfs/Qmd6bu3559NAzX2LegaLn7fwQ1QiQ9b72Cr8LwYL9nL5Tr"
+			]
+		},
+		"hardhat/console.sol": {
+			"keccak256": "0x7434453e6d3b7d0e5d0eb7846ffdbc27f0ccf3b163591263739b628074dc103a",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://49355f780520494d1d5a0f01858385e51bb5280ce0ecfb960f16995065dca395",
+				"dweb:/ipfs/QmSwJ6C5QLz6xKeQZS8wbwjU1KxRFTYfwbGmtzisd5sRW4"
+			]
+		}
+	},
+	"version": 1
+}

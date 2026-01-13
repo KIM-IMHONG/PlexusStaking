@@ -1,0 +1,107 @@
+{
+	"deploy": {
+		"VM:-": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"main:1": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"ropsten:3": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"rinkeby:4": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"kovan:42": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"goerli:5": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"Custom": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		}
+	},
+	"data": {
+		"bytecode": {
+			"functionDebugData": {},
+			"generatedSources": [],
+			"linkReferences": {},
+			"object": "",
+			"opcodes": "",
+			"sourceMap": ""
+		},
+		"deployedBytecode": {
+			"functionDebugData": {},
+			"generatedSources": [],
+			"immutableReferences": {},
+			"linkReferences": {},
+			"object": "",
+			"opcodes": "",
+			"sourceMap": ""
+		},
+		"gasEstimates": null,
+		"methodIdentifiers": {
+			"airdropInfo()": "29b111b4",
+			"userInfo(address)": "1959a002"
+		}
+	},
+	"abi": [
+		{
+			"inputs": [],
+			"name": "airdropInfo",
+			"outputs": [
+				{
+					"internalType": "uint256",
+					"name": "accPLXPerShare",
+					"type": "uint256"
+				},
+				{
+					"internalType": "uint256",
+					"name": "lastRewardTimeStamp",
+					"type": "uint256"
+				}
+			],
+			"stateMutability": "view",
+			"type": "function"
+		},
+		{
+			"inputs": [
+				{
+					"internalType": "address",
+					"name": "user",
+					"type": "address"
+				}
+			],
+			"name": "userInfo",
+			"outputs": [
+				{
+					"components": [
+						{
+							"internalType": "int256",
+							"name": "rewardDebt",
+							"type": "int256"
+						},
+						{
+							"internalType": "uint256",
+							"name": "totalClaimedPLX",
+							"type": "uint256"
+						}
+					],
+					"internalType": "struct IOldDistributor.UserInfo",
+					"name": "",
+					"type": "tuple"
+				}
+			],
+			"stateMutability": "view",
+			"type": "function"
+		}
+	]
+}

@@ -1,0 +1,400 @@
+{
+	"compiler": {
+		"version": "0.8.17+commit.8df45f5f"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "amount",
+						"type": "uint256"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "totalAmount",
+						"type": "uint256"
+					}
+				],
+				"name": "Add",
+				"type": "event"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "newAmount",
+						"type": "uint256"
+					}
+				],
+				"name": "Set",
+				"type": "event"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "addAmount",
+						"type": "uint256"
+					}
+				],
+				"name": "addPlxDistribute",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "airdropInfo",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "accPLXPerShare",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "lastRewardTimeStamp",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "user",
+						"type": "address"
+					},
+					{
+						"internalType": "uint256",
+						"name": "amount",
+						"type": "uint256"
+					}
+				],
+				"name": "deposit",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "amount",
+						"type": "uint256"
+					}
+				],
+				"name": "emergencyWithdrawal",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "user",
+						"type": "address"
+					}
+				],
+				"name": "harvest",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "_PLX",
+						"type": "address"
+					},
+					{
+						"internalType": "address",
+						"name": "_gPLX",
+						"type": "address"
+					},
+					{
+						"internalType": "address",
+						"name": "_oldcontract",
+						"type": "address"
+					},
+					{
+						"internalType": "uint256",
+						"name": "_stakingStartTime",
+						"type": "uint256"
+					}
+				],
+				"name": "init",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_accPLXPerShare",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "_lastRewardTimeStamp",
+						"type": "uint256"
+					}
+				],
+				"name": "migrateAirdrop",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "_user",
+						"type": "address"
+					},
+					{
+						"internalType": "uint256",
+						"name": "amount",
+						"type": "uint256"
+					}
+				],
+				"name": "migrateSnapshotUser",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "_user",
+						"type": "address"
+					}
+				],
+				"name": "migrateUser",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "_user",
+						"type": "address"
+					}
+				],
+				"name": "pendingPLX",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "pendingAmount",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "plxPerSecondReward",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_startTime",
+						"type": "uint256"
+					}
+				],
+				"name": "setClaimStartTime",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "amount",
+						"type": "uint256"
+					}
+				],
+				"name": "setPlxDistribute",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "totalPlxDistribute",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "updateAirdrop",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"name": "userInfo",
+				"outputs": [
+					{
+						"internalType": "int256",
+						"name": "rewardDebt",
+						"type": "int256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "totalClaimedPLX",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "user",
+						"type": "address"
+					},
+					{
+						"internalType": "uint256",
+						"name": "amount",
+						"type": "uint256"
+					}
+				],
+				"name": "withdraw",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/PLXDistributor.sol": "PLXDistributor"
+		},
+		"evmVersion": "london",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/PLXDistributor.sol": {
+			"keccak256": "0xd5c0f9d2c002fe9433e6e8ac60124cad8a732bae5574a4623efd77e68a39f958",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://d0476a1820fc28b98adfc26862bbe7111a5b9e99d786909df518731e8814284b",
+				"dweb:/ipfs/QmRUKhtYJDBn6ug4GgiGYCYWYVUJuLKTxou3xxSFVbj8MU"
+			]
+		},
+		"contracts/interfaces/IERC20.sol": {
+			"keccak256": "0x1ab3012a280c139badcae1b45bb4f3040fa0287d1d9240e007906b62092ed667",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://3b9a87689cea8284ae4259f3ddda605c6392a6997eb0f25b05abe646ebc39e9d",
+				"dweb:/ipfs/QmQwuaf32TkAT9TGL3xkTHoLat6CAd1VVjdcUAZKrasUWo"
+			]
+		},
+		"contracts/libraries/Address.sol": {
+			"keccak256": "0x230882905380e18c6c393b73e9f3f9eb8b8a4c976250961a6d64ebca993c5e77",
+			"urls": [
+				"bzz-raw://34419380efb7c2cdb1f23beb883b674159bc52f1b3b3bd8f70ac91b7c55b56b5",
+				"dweb:/ipfs/QmXnHW5k5SSym8tsswzXVu4ihpWkVyX1V5dAHgo5wWW78u"
+			]
+		},
+		"contracts/libraries/SafeCast.sol": {
+			"keccak256": "0xfaaa1a9292145f76e5316003de2a5df6197edfb7ad1a07344cffe1d0e94cae83",
+			"urls": [
+				"bzz-raw://c4a8ea5a50cc038d30576c6861eec8eaa15805c9af058b7eaf84d5e1cdabee9d",
+				"dweb:/ipfs/QmakiLi8Uc6vvKTiYAcyFkUnVq4vqx5xA3hNDWPV4t47Yb"
+			]
+		},
+		"contracts/libraries/SafeERC20.sol": {
+			"keccak256": "0x6ad5bcb279432b5f864d1fa4616caf280cd8eb3f48624788ea53514e3b0fedbf",
+			"urls": [
+				"bzz-raw://94a92640343969fdf285896bae41c3b40c1cece830ead6024207562d79dd1f48",
+				"dweb:/ipfs/QmdpJAoEVVsNPhh9G9NjD9iEtZrNhbVF6zK9R8oZFYMa84"
+			]
+		},
+		"contracts/libraries/SafeMath.sol": {
+			"keccak256": "0x5ea01ccb9d51ccb2dfeaf50bf0577ef9a4663df3a4f48223cd0b95f5bac83bb7",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://a786fcfa784ab78c175f253f99cdfe13ba523842c500ed238cc65c8171127512",
+				"dweb:/ipfs/Qmd6bu3559NAzX2LegaLn7fwQ1QiQ9b72Cr8LwYL9nL5Tr"
+			]
+		},
+		"contracts/libraries/SignedSafeMath.sol": {
+			"keccak256": "0x3bf82b1ef3d669c467367f09a55f0ec2852de131b3fa2685183d4a81c18be169",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://651ffac865cee9a3aa31dc539e2078918a9da7ca2f4d927fae8e89d2bccd66c2",
+				"dweb:/ipfs/QmduxtAVzYiKQnk1MxvuDdXXbHecJz57KCvUPeXSV3Gkxa"
+			]
+		}
+	},
+	"version": 1
+}
